@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "enemies": [
+    {
+      "id": "wind_listener",
+      "name": "听风生",
+      "title": "茶楼掮客",
+      "chapter": "old_street_teahouse",
+      "encounter_type": "normal",
+      "threat": 16,
+      "destiny_target": 17,
+      "score_threshold": 16,
+      "trait_name": "听风辨气",
+      "trait_text": "玩家本关第一次忍耐时，额外获得 1 点怒气。",
+      "trait_effect": {
+        "type": "player_first_endure_bonus",
+        "anger": 1
+      },
+      "ai_profile": {
+        "id": "tutorial_basic",
+        "aggression": 1,
+        "prefers": [
+          "single",
+          "pair"
+        ]
+      },
+      "reward_pool": "chapter_1_basic",
+      "prototype_enabled": true
+    },
+    {
+      "id": "iron_abacus",
+      "name": "铁算盘",
+      "title": "旧街账房",
+      "chapter": "old_street_teahouse",
+      "encounter_type": "normal",
+      "threat": 22,
+      "destiny_target": 19,
+      "score_threshold": 22,
+      "trait_name": "锱铢必较",
+      "trait_text": "玩家每次藏牌，敌方局势 +1。",
+      "trait_effect": {
+        "type": "enemy_pressure_on_stash",
+        "pressure": 1
+      },
+      "ai_profile": {
+        "id": "pressure_pair",
+        "aggression": 2,
+        "prefers": [
+          "pair",
+          "three"
+        ]
+      },
+      "reward_pool": "chapter_1_basic",
+      "prototype_enabled": true
+    },
+    {
+      "id": "night_lamp_keeper",
+      "name": "夜灯掌柜",
+      "title": "旧街茶局主",
+      "chapter": "old_street_teahouse",
+      "encounter_type": "boss",
+      "threat": 30,
+      "destiny_target": 21,
+      "score_threshold": 30,
+      "trait_name": "灯下看命",
+      "trait_text": "结算时命运牌更极端，可能偏低也可能偏高。",
+      "trait_effect": {
+        "type": "swingy_destiny_card",
+        "low_range": [
+          1,
+          4
+        ],
+        "high_range": [
+          10,
+          12
+        ]
+      },
+      "ai_profile": {
+        "id": "boss_balanced",
+        "aggression": 3,
+        "prefers": [
+          "single",
+          "pair",
+          "straight",
+          "bomb"
+        ]
+      },
+      "reward_pool": "chapter_1_boss",
+      "prototype_enabled": true
+    }
+  ]
+}

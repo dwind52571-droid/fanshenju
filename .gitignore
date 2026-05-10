@@ -1,0 +1,121 @@
+# macOS / Finder
+.DS_Store
+._*
+.AppleDouble
+.LSOverride
+Icon?
+
+# Windows / Linux desktop metadata
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*~
+
+# Editor / IDE local state
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+*.tmp
+*.bak
+*.orig
+
+# Logs / temp / cache
+*.log
+logs/
+tmp/
+temp/
+.tmp/
+.temp/
+.cache/
+cache/
+
+# Godot generated files and local settings
+.godot/
+.import/
+*.import
+export.cfg
+export_presets.cfg
+override.cfg
+*.translation
+
+# Godot mono / C# generated files, if added later
+.mono/
+bin/
+obj/
+
+# Game builds / exports / packaged artifacts
+builds/
+exports/
+dist/
+release/
+releases/
+*.app/
+*.dmg
+*.pkg
+*.exe
+*.msi
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Temporary image drop zone.
+# Curated concept images should live in concepts/ui, concepts/cards, concepts/characters, or concepts/keep.
+concepts/source/
+
+# Rejected explorations can be kept locally unless we explicitly decide to archive them.
+concepts/rejected/
+
+# Heavy editable source art files.
+# Exported/reference PNGs can be committed after curation.
+*.psd
+*.psb
+*.ai
+*.eps
+*.clip
+*.kra
+*.afdesign
+*.afphoto
+*.sketch
+*.fig
+*.blend
+*.blend1
+*.fbx
+*.obj
+*.glb
+*.gltf
+*.wav
+*.aiff
+*.flac
+*.mp3
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Node / web tooling, if introduced later
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python tooling, if introduced later
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.mobileprovision

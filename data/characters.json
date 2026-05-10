@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "characters": [
+    {
+      "id": "all_in_guest",
+      "name": "孤注客",
+      "title": "翻盘流",
+      "archetype": "高风险·翻身流",
+      "risk_level": 5,
+      "passive_name": "孤注一掷",
+      "passive_text": "每章首次爆点不会触发严重惩罚，超出天命点的点数转化为少量倍率。",
+      "starting_bonus": {
+        "type": "bust_guard",
+        "uses_per_chapter": 1,
+        "overflow_to_multiplier_rate": 0.5
+      },
+      "unlock_state": "unlocked",
+      "prototype_enabled": true
+    },
+    {
+      "id": "strategy_scholar",
+      "name": "弈谋士",
+      "title": "情报流",
+      "archetype": "忍耐·控命流",
+      "risk_level": 3,
+      "passive_name": "后手有眼",
+      "passive_text": "每次忍耐后，下一次命运牌改为二选一。",
+      "starting_bonus": {
+        "type": "destiny_choice_after_endure",
+        "choices": 2
+      },
+      "unlock_state": "unlocked",
+      "prototype_enabled": true
+    },
+    {
+      "id": "swift_drifter",
+      "name": "游锋客",
+      "title": "快压流",
+      "archetype": "小牌·节奏流",
+      "risk_level": 3,
+      "passive_name": "游锋",
+      "passive_text": "用单张压过敌人时获得 1 层锋势，满 3 层复制一张低点牌进逆转池。",
+      "starting_bonus": {
+        "type": "single_pressure_stack",
+        "required_stacks": 3
+      },
+      "unlock_state": "locked",
+      "prototype_enabled": false
+    },
+    {
+      "id": "golden_keeper",
+      "name": "金阙掌柜",
+      "title": "经营流",
+      "archetype": "财宝·经济流",
+      "risk_level": 2,
+      "passive_name": "铁算盘外",
+      "passive_text": "逆转池中每有 1 张财宝牌，关卡铜钱奖励提高。",
+      "starting_bonus": {
+        "type": "wealth_reward_bonus",
+        "bonus_per_card": 0.15
+      },
+      "unlock_state": "locked",
+      "prototype_enabled": false
+    },
+    {
+      "id": "hidden_dragon",
+      "name": "潜龙",
+      "title": "后发流",
+      "archetype": "隐忍·爆发流",
+      "risk_level": 4,
+      "passive_name": "潜龙勿用",
+      "passive_text": "选择稳局开场时获得额外怒气；翻身成功时提高本关总分。",
+      "starting_bonus": {
+        "type": "safe_bid_anger_bonus",
+        "anger": 2,
+        "success_score_bonus": 0.2
+      },
+      "unlock_state": "locked",
+      "prototype_enabled": false
+    },
+    {
+      "id": "fate_reader",
+      "name": "观命师",
+      "title": "控命流",
+      "archetype": "顺子·命运流",
+      "risk_level": 4,
+      "passive_name": "观命",
+      "passive_text": "每次打出顺子，可将其中 1 张复制为影牌置入逆转池。",
+      "starting_bonus": {
+        "type": "straight_shadow_copy",
+        "copies": 1
+      },
+      "unlock_state": "locked",
+      "prototype_enabled": false
+    }
+  ]
+}

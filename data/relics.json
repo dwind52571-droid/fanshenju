@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "relics": [
+    {
+      "id": "borrowed_life_dice",
+      "name": "借命骰",
+      "rarity": "rare",
+      "type": "settlement",
+      "effect_text": "爆点时，可以随机丢弃逆转池 1 张牌并重新结算。每关限 1 次。",
+      "effect_id": "reroll_bust_by_discard",
+      "tags": [
+        "爆点",
+        "逆转池"
+      ],
+      "prototype_enabled": true
+    },
+    {
+      "id": "straw_boat",
+      "name": "草船",
+      "rarity": "common",
+      "type": "endure",
+      "effect_text": "每次忍耐，复制敌人上一手最低点数牌的影牌。",
+      "effect_id": "copy_enemy_lowest_on_endure",
+      "tags": [
+        "忍耐",
+        "影牌"
+      ],
+      "prototype_enabled": true
+    },
+    {
+      "id": "sky_lantern",
+      "name": "天灯",
+      "rarity": "rare",
+      "type": "settlement",
+      "effect_text": "正中天命点时，下一关手牌上限 +1。",
+      "effect_id": "hand_limit_on_perfect_hit",
+      "tags": [
+        "天命点",
+        "成长"
+      ],
+      "prototype_enabled": true
+    },
+    {
+      "id": "black_market",
+      "name": "黑市",
+      "rarity": "common",
+      "type": "economy",
+      "effect_text": "可以花费铜钱重翻命运牌。每关限 1 次。",
+      "effect_id": "pay_coin_redraw_destiny",
+      "tags": [
+        "铜钱",
+        "命运牌"
+      ],
+      "prototype_enabled": true
+    },
+    {
+      "id": "beheading_wine",
+      "name": "断头酒",
+      "rarity": "common",
+      "type": "score",
+      "effect_text": "炸弹不再加倍率，改为直接增加场面分。",
+      "effect_id": "bomb_adds_board_score",
+      "tags": [
+        "炸弹",
+        "场面分"
+      ],
+      "prototype_enabled": true
+    },
+    {
+      "id": "empty_city",
+      "name": "空城",
+      "rarity": "common",
+      "type": "defense",
+      "effect_text": "手牌少于 3 张时，敌人不能出炸弹。",
+      "effect_id": "block_enemy_bomb_low_hand",
+      "tags": [
+        "防守",
+        "手牌"
+      ],
+      "prototype_enabled": true
+    },
+    {
+      "id": "red_five_order",
+      "name": "红中令",
+      "rarity": "rare",
+      "type": "card_rule",
+      "effect_text": "本关一张 5 可视为任意点数，但不能进入逆转池。",
+      "effect_id": "five_as_wild_non_stash",
+      "tags": [
+        "万能牌",
+        "点数"
+      ],
+      "prototype_enabled": true
+    },
+    {
+      "id": "night_tide_lot",
+      "name": "夜潮签",
+      "rarity": "common",
+      "type": "stash",
+      "effect_text": "每关第一次藏牌不增加风险。",
+      "effect_id": "first_stash_no_risk",
+      "tags": [
+        "藏牌",
+        "风险"
+      ],
+      "prototype_enabled": true
+    }
+  ],
+  "reward_pools": [
+    {
+      "id": "chapter_1_basic",
+      "name": "第一章基础奖励",
+      "choices": 3,
+      "relic_ids": [
+        "straw_boat",
+        "black_market",
+        "beheading_wine",
+        "empty_city",
+        "night_tide_lot"
+      ]
+    },
+    {
+      "id": "chapter_1_boss",
+      "name": "第一章首领奖励",
+      "choices": 3,
+      "relic_ids": [
+        "borrowed_life_dice",
+        "sky_lantern",
+        "red_five_order"
+      ]
+    }
+  ]
+}

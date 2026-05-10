@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "point_rules": {
+    "A": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 5,
+    "6": 6,
+    "7": 7,
+    "8": 8,
+    "9": 9,
+    "10": 10,
+    "J": 10,
+    "Q": 10,
+    "K": 10,
+    "SMALL_JOKER": 11,
+    "BIG_JOKER": 12
+  },
+  "suits": [
+    {
+      "id": "bonds",
+      "name": "人心",
+      "poker_origin": "hearts",
+      "theme": "牵绊、热望、人情",
+      "color_hint": "muted_cinnabar"
+    },
+    {
+      "id": "blades",
+      "name": "刀兵",
+      "poker_origin": "spades",
+      "theme": "锋刃、压迫、危险",
+      "color_hint": "ink_black"
+    },
+    {
+      "id": "wealth",
+      "name": "财宝",
+      "poker_origin": "diamonds",
+      "theme": "铜钱、契约、筹码",
+      "color_hint": "tarnished_gold"
+    },
+    {
+      "id": "schemes",
+      "name": "谋略",
+      "poker_origin": "clubs",
+      "theme": "算计、布局、机关",
+      "color_hint": "river_green"
+    },
+    {
+      "id": "fate",
+      "name": "天命",
+      "poker_origin": "joker",
+      "theme": "命数、转机、隐令",
+      "color_hint": "dark_gold"
+    }
+  ],
+  "ranks": [
+    "A",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "J",
+    "Q",
+    "K"
+  ],
+  "deck_profile": {
+    "id": "standard_54",
+    "name": "标准牌组",
+    "description": "52 张基础牌加大小王，用于低保真原型。",
+    "copies_per_rank_suit": 1,
+    "include_jokers": true
+  },
+  "special_cards": [
+    {
+      "id": "small_joker",
+      "rank": "SMALL_JOKER",
+      "suit": "fate",
+      "point": 11,
+      "display_name": "小王",
+      "is_joker": true,
+      "tags": [
+        "天命",
+        "王"
+      ]
+    },
+    {
+      "id": "big_joker",
+      "rank": "BIG_JOKER",
+      "suit": "fate",
+      "point": 12,
+      "display_name": "大王",
+      "is_joker": true,
+      "tags": [
+        "天命",
+        "王"
+      ]
+    }
+  ],
+  "hand": {
+    "initial_size": 8,
+    "prototype_max_size": 9
+  },
+  "turnaround_pool": {
+    "max_stored_cards": 3,
+    "destiny_draw_count": 1
+  }
+}

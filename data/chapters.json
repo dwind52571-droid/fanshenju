@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "chapters": [
+    {
+      "id": "old_street_teahouse",
+      "name": "旧街茶局",
+      "subtitle": "人心比牌更先乱。",
+      "chapter_index": 1,
+      "nodes": [
+        {
+          "id": "old_street_01",
+          "node_type": "normal_battle",
+          "enemy_id": "wind_listener",
+          "label": "听风桌",
+          "position": {
+            "x": 0,
+            "y": 0
+          },
+          "next": [
+            "old_street_02"
+          ]
+        },
+        {
+          "id": "old_street_02",
+          "node_type": "normal_battle",
+          "enemy_id": "iron_abacus",
+          "label": "铁算盘",
+          "position": {
+            "x": 1,
+            "y": 0
+          },
+          "next": [
+            "old_street_03"
+          ]
+        },
+        {
+          "id": "old_street_03",
+          "node_type": "boss",
+          "enemy_id": "night_lamp_keeper",
+          "label": "夜灯掌柜",
+          "position": {
+            "x": 2,
+            "y": 0
+          },
+          "next": []
+        }
+      ],
+      "chapter_reward": {
+        "type": "unlock",
+        "name": "旧街入场帖",
+        "description": "解锁后续章节，并将 1 个新秘宝加入奖励池。"
+      },
+      "unlock_requirement": null,
+      "prototype_enabled": true
+    }
+  ]
+}
